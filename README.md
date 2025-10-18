@@ -1,6 +1,6 @@
 ## Recreating 99-core ML Projects
 
-- [ ] Project 1: House Price Prediction
+- [X] Project 1: House Price Prediction
 - [ ] Project 2: Titanic Survival Prediction
 - [ ] Project 3: Iris Flower Classification
 - [ ] Project 4: Customer Segmentation using K-Means
